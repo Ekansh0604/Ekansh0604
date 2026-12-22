@@ -125,7 +125,7 @@ Alongside development, I'm working through graphs, dynamic programming and DSA r
 
 <img src="https://streak-stats.demolab.com?user=Ekansh0604&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" width="65%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ekansh0604&theme=github-dark&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ekansh0604&theme=github-dark&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" /> -->
 
 </div>
 
