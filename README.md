@@ -50,7 +50,6 @@ A wearable assistive technology project that translates recognised hand gestures
 ### 02 · Amazon Frontend Clone
 
 [![Repository](https://img.shields.io/badge/View%20repository-amazon__frontend__clone-2563EB?style=flat-square&logo=github)](https://github.com/Ekansh0604/amazon_frontend_clone)
-[![Live demo](https://img.shields.io/badge/Live%20Demo-Visit%20Website-16A34A?style=flat-square)](https://ekansh0604.github.io/amazon_frontend_clone/)
 
 A responsive e-commerce learning project built with vanilla JavaScript.
 
@@ -107,10 +106,6 @@ A smart circadian rhythm device project exploring desk presence detection, light
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-## What's next
-
-**DevPilot AI** — a planned AI-powered developer intelligence platform for exploring GitHub repositories, understanding codebases and answering code-related questions using retrieval-augmented generation (RAG).
 
 Alongside development, I'm working through graphs, dynamic programming and DSA revision for software engineering interviews.
 
